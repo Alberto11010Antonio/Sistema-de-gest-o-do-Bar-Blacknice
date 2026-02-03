@@ -1,0 +1,173 @@
+/* Estilos personalizados para o Bar Blacknice */
+
+/* Cores do tema */
+:root {
+    --primary-blue: #1e3a8a;
+    --secondary-blue: #3b82f6;
+    --accent-gold: #d4af37;
+    --dark-bg: #0f172a;
+    --light-bg: #f8fafc;
+}
+
+/* Layout geral */
+.sidebar {
+    background: linear-gradient(180deg, var(--dark-bg) 0%, var(--primary-blue) 100%);
+    min-height: 100vh;
+    color: white;
+}
+
+.sidebar a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    padding: 12px 15px;
+    display: block;
+    border-radius: 8px;
+    margin: 5px 0;
+    transition: all 0.3s;
+}
+
+.sidebar a:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.sidebar a.active {
+    color: white;
+    background: var(--secondary-blue);
+    border-left: 4px solid var(--accent-gold);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background: white;
+    border-bottom: 2px solid var(--light-bg);
+    font-weight: 600;
+}
+
+/* Botões */
+.btn-primary {
+    background: var(--primary-blue);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background: var(--secondary-blue);
+    transform: translateY(-2px);
+}
+
+/* Tabelas */
+.table th {
+    background: var(--light-bg);
+    color: var(--primary-blue);
+    font-weight: 600;
+    border: none;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(30, 58, 138, 0.05);
+}
+
+/* Badges */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+        position: static;
+    }
+    
+    .content-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px !important;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Ícones */
+.bi {
+    margin-right: 8px;
+    font-size: 1.1em;
+}
+
+/* Footer */
+.footer {
+    background: var(--light-bg) !important;
+    border-top: 1px solid #dee2e6;
+    font-size: 0.9em;
+}
+
+/* Alertas */
+.alert {
+    border: none;
+    border-radius: 8px;
+    padding: 15px 20px;
+}
+
+/* Formulários */
+.form-control {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-blue);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Modais */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+}
+
+.modal-header {
+    background: var(--light-bg);
+    border-radius: 12px 12px 0 0;
+}
+
+/* Progress bars */
+.progress {
+    border-radius: 10px;
+    background: #e2e8f0;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}

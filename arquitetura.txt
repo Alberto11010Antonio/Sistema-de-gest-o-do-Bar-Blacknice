@@ -1,0 +1,56 @@
+├── index.php                 # Página inicial
+├── login.php                 # Processamento de login
+├── logout.php                # Logout do sistema
+│
+├── assets/
+│   ├── css/
+│   │   ├── Estilos_principais.css         # Estilos principais
+│   │   └── components.css   # Estilos dos componentes
+│   └── js/
+│       └── principal.js          # JavaScript do sistema
+│
+├── config/
+│   ├── database.php         # Configuração do banco de dados
+│   └── constants.php        # Constantes do sistema
+│
+├── controllers/
+│   ├── AdminController.php  # Controlador do administrador
+│   ├── FuncionarioController.php # Controlador do funcionário
+│   └── AuthController.php   # Controlador de autenticação
+│
+├── models/
+│   ├── User.php             # Modelo de usuário
+│   ├── funcionario.php         # Modelo de funcionário
+│   ├── bebida.php            # Modelo de bebida
+│   ├── Mesa.php            # Modelo de mesa
+│   ├── pedido.php            # Modelo de pedido
+│   └── Client.php           # Modelo de cliente
+│
+├── views/
+│   ├── layouts/
+│   │   ├── header.php       # Cabeçalho comum
+│   │   └── footer.php       # Rodapé comum
+│   │
+│   ├── auth/
+│   │   └── login.php        # Página de login
+│   │
+│   ├── admin/
+│   │   ├── index.php    # Dashboard do admin
+│   │   ├── funcionarios.php    # Gerenciar funcionários
+│   │   ├── bebidas.php       # Gerenciar bebidas
+│   │   ├── stock.php        # Gestão de stock
+│   │   └── Relatorios.php      # Relatórios
+│   │
+│   └── Funcionario/
+│       ├── index.php    # index do funcionário
+│       ├── clients.php      # Gerenciar clientes
+│       ├── pedidos.php       # Gerenciar pedidos
+│       ├── mesas.php       # Gerenciar mesas
+│       └── reservas.php # Reservas
+│
+├── includes/
+│   ├── funcoes_auxiliares.php        # Funções auxiliares
+│   └── sessao.php          # Gerenciamento de sessão
+│
+└── sql/
+    └── database.sql         # Script do banco de dados

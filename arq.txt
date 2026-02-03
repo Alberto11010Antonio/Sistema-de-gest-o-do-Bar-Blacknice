@@ -1,0 +1,74 @@
+bar-blacknice/
+│
+├── index.php                 # Redireciona para login
+├── login.php                 # Página de login (visual)
+├── logout.php                # Destrói sessão
+│
+├── assets/
+│   ├── bootstrap/
+│   │   ├── css/
+│   │   │   └── bootstrap.min.css     # BAIXE DO SITE DO BOOTSTRAP
+│   │   ├── js/
+│   │   │   └── bootstrap.bundle.min.js # BAIXE DO SITE DO BOOTSTRAP
+│   │   └── icons/
+│   │       └── bootstrap-icons.css   # BAIXE DO SITE DO BOOTSTRAP ICONS
+│   ├── css/
+│   │   ├── style.css        # Estilos principais
+│   │   └── custom.css       # Estilos personalizados
+│   ├── js/
+│   │   └── main.js          # JavaScript customizado
+│   └── images/
+│       └── logo.png         # Logo do bar
+│
+├── config/
+│   └── database.php         # Conexão com banco de dados
+│
+├── includes/
+│   ├── auth.php             # Processa login (POST do formulário)
+│   ├── session.php          # Verifica sessão e funções de sessão
+│   ├── functions.php        # Funções auxiliares (gerar QR, exportar, etc.)
+│   ├── sidebar_admin.php    # Sidebar do admin (reutilizável)
+│   └── sidebar_funcionario.php # Sidebar do funcionário (reutilizável)
+│
+├── admin/
+│   ├── dashboard.php        # Dashboard do admin
+│   ├── funcionarios/
+│   │   ├── index.php        # Listar funcionários
+│   │   ├── registrar.php    # Registrar novo funcionário
+│   │   ├── visualizar.php   # Ver detalhes do funcionário
+│   │   ├── editar.php       # Editar funcionário
+│   │   └── remover.php      # Remover/desativar funcionário
+│   ├── bebidas/
+│   │   ├── index.php        # Listar bebidas
+│   │   ├── adicionar.php    # Adicionar nova bebida
+│   │   ├── editar.php       # Editar bebida
+│   │   └── remover.php      # Remover bebida
+│   ├── stock/
+│   │   ├── index.php        # Gestão de stock
+│   │   └── repor_geral.php  # Reposição geral de stock
+│   └── relatorios/
+│       ├── index.php        # Página de relatórios
+│       ├── pdf.php          # Gerar PDF
+│       └── excel.php        # Gerar Excel
+│
+├── funcionario/
+│   ├── dashboard.php        # Dashboard do funcionário
+│   ├── clientes/
+│   │   └── registrar.php    # Registrar cliente
+│   ├── bebidas/
+│   │   └── catalogo.php     # Catálogo de bebidas
+│   ├── pedidos/
+│   │   ├── index.php        # Listar pedidos
+│   │   ├── novo.php         # Criar novo pedido
+│   │   ├── editar.php       # Editar pedido
+│   │   ├── detalhes.php     # Detalhes do pedido
+│   │   ├── fechar.php       # Fechar pedido
+│   │   └── cancelar.php     # Cancelar pedido
+│   └── mesas/
+│       ├── index.php        # Verificar mesas
+│       ├── reservar.php     # Reservar mesa
+│       ├── liberar_mesa.php # Liberar mesa
+│       └── cancelar_reserva.php # Cancelar reserva
+│
+└── sql/
+    └── database_corrigido.sql # Script SQL corrigido
